@@ -1,5 +1,5 @@
 resource "azurerm_network_security_group" "webnsg" {
-  name = "webnsg30"
+  name = "webnsg29"
   resource_group_name = "TCS-TF-Labs"
   location = "centralindia"
   tags = {
