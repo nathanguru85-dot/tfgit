@@ -2,7 +2,7 @@ provider "azurerm" {
     features{}
 }
 resource "azurerm_network_security_group" "webnsg" {
-  name = "webnsg29"
+  name = "webnsg38"
   resource_group_name = "TCS-TF-Labs"
   location = "centralindia"
   tags = {
